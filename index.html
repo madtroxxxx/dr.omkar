@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjeevani Clinic Journey</title>
+    <meta name="description" content="Experience a modern, secure, and integrated patient journey at a Sanjeevani-Enabled Clinic.">
+    <meta name="keywords" content="Sanjeevani, digital health, patient journey, clinic, modern healthcare, secure data">
+    <meta name="author" content="Your Name/Company">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sanjeevani-blue': '#2D76B9',
+                        'sanjeevani-light-blue': '#EBF3F8',
+                        'sanjeevani-green': '#4CAF50',
+                        'sanjeevani-gray': '#F5F7F9',
+                        'sanjeevani-dark-text': '#333A40',
+                        'sanjeevani-light-text': '#6B7280',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideInLeft: {
+                            '0%': { transform: 'translateX(-100%)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        slideInRight: {
+                            '0%': { transform: 'translateX(100%)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        pulseBg: {
+                            '0%, 100%': { backgroundColor: 'rgba(76, 175, 80, 0.2)' },
+                            '50%': { backgroundColor: 'rgba(76, 175, 80, 0.4)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { 'background-position': '-1000px 0' },
+                            '100%': { 'background-position': '1000px 0' },
+                        }
+                    },
+                    animation: {
+                        fadeIn: 'fadeIn 0.8s ease-out forwards',
+                        slideInLeft: 'slideInLeft 0.8s ease-out forwards',
+                        slideInRight: 'slideInRight 0.8s ease-out forwards',
+                        pulseBg: 'pulseBg 2s infinite ease-in-out',
+                        float: 'float 3s infinite ease-in-out',
+                        shimmer: 'shimmer 1.5s infinite linear',
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-sanjeevani-gray text-sanjeevani-dark-text font-sans leading-relaxed antialiased overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-sanjeevani-blue to-blue-600 shadow-lg py-4 px-6 md:px-12 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-heading font-bold text-white tracking-tight">
+                <span class="text-sanjeevani-green">Sanjeevani</span> Clinic
+            </h1>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="#welcome" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium">Journey</a></li>
+                    <li><a href="#about" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium">About</a></li>
+                    <li><a href="#contact" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-white focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute left-0 w-full bg-gradient-to-b from-sanjeevani-blue to-blue-700 py-4 shadow-lg animate-fadeIn">
+            <ul class="flex flex-col items-center space-y-4">
+                <li><a href="#welcome" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium text-lg block py-2">Journey</a></li>
+                <li><a href="#about" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium text-lg block py-2">About</a></li>
+                <li><a href="#contact" class="text-white hover:text-sanjeevani-light-blue transition-colors duration-300 font-medium text-lg block py-2">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-16">
+        <section id="welcome" class="relative bg-gradient-to-br from-sanjeevani-light-blue to-white py-20 px-4 flex items-center justify-center min-h-[60vh]">
+            <div class="text-center max-w-4xl mx-auto z-10 animate-fadeIn">
+                <h2 class="font-heading text-5xl md:text-6xl font-extrabold text-sanjeevani-blue mb-6 leading-tight drop-shadow-md">
+                    Your Health Journey, <br class="hidden md:inline">Seamlessly Connected.
+                </h2>
+                <p class="text-xl md:text-2xl text-sanjeevani-dark-text mb-8 max-w-2xl mx-auto opacity-90">
+                    Experience the future of healthcare with Sanjeevani: Secure, Smart, and Patient-Centric.
+                </p>
+                <button id="start-journey-btn" class="bg-sanjeevani-green hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-green-300 text-xl md:text-2xl animate-float">
+                    Start Your Journey
+                </button>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-sanjeevani-gray to-transparent pointer-events-none"></div>
+            <div class="absolute inset-0 bg-contain bg-no-repeat bg-right-bottom opacity-10" style="background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="10" fill="%232D76B9" opacity="0.1"/><circle cx="80" cy="50" r="15" fill="%234CAF50" opacity="0.1"/><path d="M50 0 L100 50 L50 100 L0 50 Z" fill="%232D76B9" opacity="0.05"/></svg>');"></div>
+        </section>
+
+        <!-- Patient Journey Steps -->
+        <div class="max-w-6xl mx-auto px-4 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+            <!-- Step 1: Arrival -->
+            <section id="step1" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn delay-100 hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-sanjeevani-blue rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    1
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-sanjeevani-blue mb-4">Step 1: Arrival & Identification</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        Welcome to a seamless check-in. Our system recognizes you instantly.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <p class="font-bold text-sanjeevani-dark-text mb-3 text-xl flex items-center justify-center md:justify-start">
+                            <span class="inline-block bg-blue-200 text-blue-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">RECEPTIONIST</span> "Welcome, what is your Sanjeevani ID?"
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                            <input type="text" id="sanjeevani-id" placeholder="Scan QR or Enter ID" class="flex-grow px-5 py-3 border border-gray-300 rounded-lg focus:ring-sanjeevani-blue focus:border-sanjeevani-blue outline-none text-lg">
+                            <button id="id-scan-btn" class="bg-gradient-to-r from-sanjeevani-blue to-blue-500 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:from-blue-600 hover:to-sanjeevani-blue transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-blue-300">
+                                <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                                Scan ID
+                            </button>
+                        </div>
+                        <div id="id-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 2: Consent -->
+            <section id="step2" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-sanjeevani-green rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    2
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-sanjeevani-green mb-4">Step 2: Informed Consent</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        You are always in control of your medical data. Grant access securely.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <p class="font-bold text-sanjeevani-dark-text mb-3 text-xl flex items-center justify-center md:justify-start">
+                            <span class="inline-block bg-blue-200 text-blue-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">SYSTEM</span> “Do you allow this doctor to view your medical history?”
+                        </p>
+                        <div class="flex items-center justify-center md:justify-start space-x-4">
+                            <button id="consent-allow-btn" class="bg-sanjeevani-green text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-green-600 transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-green-300">
+                                <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Allow Access
+                            </button>
+                            <button id="consent-deny-btn" class="bg-gray-400 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-gray-500 transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-gray-300">
+                                <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Deny
+                            </button>
+                        </div>
+                        <div id="consent-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Clinical Flow Begins -->
+            <section id="step3" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-purple-500 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    3
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-purple-600 mb-4">Step 3: Clinical Flow Begins</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        A safe space for open dialogue. Our system is trained for empathy and privacy.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <p class="font-bold text-sanjeevani-dark-text mb-3 text-xl flex items-center justify-center md:justify-start">
+                            <span class="inline-block bg-purple-200 text-purple-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">DOCTOR</span> "Tell me what brings you here today?"
+                        </p>
+                        <p class="text-lg text-gray-700 mb-4 italic">
+                            <span class="inline-block bg-gray-200 text-gray-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">PATIENT</span> "I missed my period."
+                        </p>
+                        <div id="clinical-dialogue-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600">
+                            System ensures a neutral and supportive environment.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 4: Data Entry & Integration -->
+            <section id="step4" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-orange-500 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    4
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-orange-600 mb-4">Step 4: Smart Data Capture</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        Quickly integrate lab reports and vitals with intelligent tools.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <p class="font-bold text-sanjeevani-dark-text mb-3 text-xl flex items-center justify-center md:justify-start">
+                            <span class="inline-block bg-orange-200 text-orange-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">DOCTOR</span> "Let's capture this data."
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                            <button id="scan-lab-btn" class="bg-gradient-to-r from-orange-500 to-amber-500 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:from-amber-600 hover:to-orange-500 transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-amber-300">
+                                <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                Scan Lab Report
+                            </button>
+                            <button id="add-notes-btn" class="bg-gray-300 text-gray-800 font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-gray-400 transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-gray-300">
+                                <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                                Add Voice Notes
+                            </button>
+                        </div>
+                        <div id="data-entry-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 5: Smart Categorization (Background) -->
+            <section id="step5" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-blue-400 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    5
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-blue-500 mb-4">Step 5: Intelligent Categorization</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        Your history is updated in real-time, categorized smartly, and sensitive data is masked by default.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
+                            <div id="categorization-spinner" class="animate-spin h-8 w-8 text-blue-500" style="display: none;">
+                                <svg class="h-full w-full" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                            </div>
+                            <p id="categorization-text" class="font-bold text-sanjeevani-dark-text text-xl">
+                                Processing medical history...
+                            </p>
+                        </div>
+                        <div id="categorization-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600 flex items-center justify-center md:justify-start">
+                            <span id="sensitive-mask-info" class="text-red-500 font-semibold flex items-center hidden">
+                                <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"></path></svg>
+                                Sensitive details masked.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 6: Exit & Auto-Sync -->
+            <section id="step6" class="bg-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-8 animate-fadeIn hidden-step">
+                <div class="flex-shrink-0 w-24 h-24 md:w-32 md:h-32 bg-indigo-500 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-md">
+                    6
+                </div>
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="font-heading text-3xl font-semibold text-indigo-600 mb-4">Step 6: Seamless Exit & Sync</h3>
+                    <p class="text-sanjeevani-light-text mb-6 text-lg">
+                        No paperwork, no hassle. Your data is instantly updated and accessible anywhere, securely.
+                    </p>
+                    <div class="relative bg-sanjeevani-light-blue p-6 rounded-xl shadow-inner text-center md:text-left">
+                        <p class="font-bold text-sanjeevani-dark-text mb-3 text-xl flex items-center justify-center md:justify-start">
+                            <span class="inline-block bg-indigo-200 text-indigo-800 rounded-full px-3 py-1 text-sm mr-2 font-medium">DOCTOR</span> "Session closed."
+                        </p>
+                        <button id="close-session-btn" class="bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:from-purple-600 hover:to-indigo-500 transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-purple-300">
+                            <svg class="w-6 h-6 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            Close Session
+                        </button>
+                        <div id="exit-status" class="mt-4 text-center md:text-left font-medium text-sm text-gray-600"></div>
+                        <div id="summary-display" class="mt-6 p-4 bg-white rounded-lg shadow-md border border-gray-200 hidden">
+                            <h4 class="font-heading text-xl font-semibold text-sanjeevani-blue mb-2">Session Summary</h4>
+                            <p class="text-sanjeevani-dark-text text-lg">
+                                <span class="font-medium">Prescription:</span> Iron Supplements, Folic Acid.
+                            </p>
+                            <p class="text-sanjeevani-dark-text text-lg mt-1">
+                                <span class="font-medium">Action Plan:</span> Follow-up in 2 weeks, consult gynecologist.
+                            </p>
+                            <p class="text-green-600 font-medium mt-3 flex items-center">
+                                <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Successfully saved to your Sanjeevani account!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section id="about" class="py-20 px-4 bg-white text-center">
+            <h2 class="font-heading text-4xl font-bold text-sanjeevani-blue mb-6">About Sanjeevani</h2>
+            <p class="max-w-3xl mx-auto text-lg text-sanjeevani-light-text mb-8">
+                Sanjeevani is pioneering a new era of healthcare. Our platform ensures medical records are not just digital, but also intelligent, secure, and always controlled by the patient. We empower both patients and practitioners with seamless access to comprehensive, categorized health histories, promoting better diagnostics and personalized care.
+            </p>
+            <div class="flex flex-wrap justify-center gap-8 max-w-5xl mx-auto">
+                <div class="w-full sm:w-1/2 lg:w-1/3 p-4">
+                    <div class="bg-sanjeevani-light-blue rounded-xl p-6 shadow-md h-full flex flex-col justify-center items-center">
+                        <svg class="w-16 h-16 text-sanjeevani-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.004 12.004 0 002.92 12c0 1.603.201 3.203.597 4.795a12.004 12.004 0 0010.597 5.097 12.004 12.004 0 0010.597-5.097c.396-1.592.597-3.192.597-4.795a12.004 12.004 0 00-1.472-6.856z"></path></svg>
+                        <h3 class="font-heading text-xl font-semibold text-sanjeevani-blue mb-2">Enhanced Security</h3>
+                        <p class="text-sanjeevani-light-text">Your data is protected with state-of-the-art encryption and patient-controlled access.</p>
+                    </div>
+                </div>
+                <div class="w-full sm:w-1/2 lg:w-1/3 p-4">
+                    <div class="bg-sanjeevani-light-blue rounded-xl p-6 shadow-md h-full flex flex-col justify-center items-center">
+                        <svg class="w-16 h-16 text-sanjeevani-green mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="font-heading text-xl font-semibold text-sanjeevani-green mb-2">Smart Integration</h3>
+                        <p class="text-sanjeevani-light-text">Seamlessly integrates all health data, from lab results to voice notes.</p>
+                    </div>
+                </div>
+                <div class="w-full sm:w-1/2 lg:w-1/3 p-4">
+                    <div class="bg-sanjeevani-light-blue rounded-xl p-6 shadow-md h-full flex flex-col justify-center items-center">
+                        <svg class="w-16 h-16 text-purple-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        <h3 class="font-heading text-xl font-semibold text-purple-500 mb-2">Empathetic Design</h3>
+                        <p class="text-sanjeevani-light-text">Systems trained to neutralize sensitive contexts and protect patient privacy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 px-4 bg-sanjeevani-dark-text text-center text-white">
+            <h2 class="font-heading text-4xl font-bold text-white mb-6">Get in Touch</h2>
+            <p class="max-w-2xl mx-auto text-lg text-gray-300 mb-8">
+                Ready to transform your clinic or just want to learn more? Contact us today!
+            </p>
+            <form class="max-w-xl mx-auto space-y-6">
+                <input type="text" placeholder="Your Name" class="w-full p-4 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sanjeevani-blue" required>
+                <input type="email" placeholder="Your Email" class="w-full p-4 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sanjeevani-blue" required>
+                <textarea placeholder="Your Message" rows="5" class="w-full p-4 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sanjeevani-blue" required></textarea>
+                <button type="submit" class="bg-gradient-to-r from-sanjeevani-green to-emerald-600 text-white font-bold py-4 px-10 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-emerald-300 text-lg">
+                    Send Message
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-sanjeevani-blue py-8 px-6 md:px-12 text-center text-white text-opacity-80">
+        <div class="max-w-7xl mx-auto">
+            <p>&copy; 2023 Sanjeevani Clinic. All rights reserved.</p>
+            <p class="mt-2 text-sm">Empowering Healthcare with Innovation and Empathy.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

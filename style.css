@@ -1,0 +1,61 @@
+/*
+    Custom CSS for Sanjeevani Clinic Website
+    This file contains custom styles, keyframes, and animations
+    that go beyond basic Tailwind utility classes.
+*/
+
+/* Base styles and custom font smoothing */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide steps initially for JavaScript animation */
+.hidden-step {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.visible-step {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Custom shimmer effect for loading states (e.g., in a future feature where content might load) */
+.shimmer-bg {
+    background: linear-gradient(to right, #f6f7f8 0%, #edeef1 20%, #f6f7f8 40%);
+    background-size: 1000px 100%;
+    animation: shimmer 1.5s infinite linear;
+}
+
+/* Utility for dynamic opacity changes (e.g., for background elements) */
+.opacity-10 {
+    opacity: 0.1;
+}
+
+/* Smooth transitions for interactive elements */
+button, input[type="text"], textarea {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Mobile menu specific styles */
+#mobile-menu {
+    top: 72px; /* Adjust based on header height */
+}
+
+/* Responsive adjustments for large headings */
+@media (max-width: 768px) {
+    #welcome h2 {
+        font-size: 3rem; /* Smaller on mobile */
+    }
+    #welcome p {
+        font-size: 1.25rem;
+    }
+    #start-journey-btn {
+        font-size: 1.5rem;
+        padding: 1rem 2.5rem;
+    }
+}
